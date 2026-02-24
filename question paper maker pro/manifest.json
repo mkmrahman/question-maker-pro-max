@@ -1,0 +1,22 @@
+{
+  "name": "প্রো প্রশ্নপত্র মেকার",
+  "short_name": "প্রশ্নপত্র",
+  "description": "পেশাদার প্রশ্নপত্র তৈরি, কাস্টমাইজ ও এক্সপোর্ট করুন",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a237e",
+  "theme_color": "#1a237e",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
